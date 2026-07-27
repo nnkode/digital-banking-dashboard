@@ -1,0 +1,125 @@
+<!-- HTML webpage container code -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Banking Dashboard</title>
+
+    <link rel="stylesheet" href="style.css"> <!-- linked html to css-->
+</head>
+
+<body>
+
+    <aside> <!-- side bar -->
+
+        <h2>🏦 MyBank</h2>
+
+        <nav> <!-- content inside is used for user navigation -->
+            <ul> <!-- unordered list -->
+                <li>Dashboard</li>
+                <li>Accounts</li>
+                <li>Transactions</li>
+                <li>Cards</li>
+                <li>Transfer</li>
+                <li>Settings</li>
+            </ul>
+        </nav>
+
+    </aside>
+
+    <main> <!-- Primary content of the webpage. -->
+
+      <header class="header">
+
+        <h1>Welcome Back, Naosheen 👋</h1>
+
+        <div class="header-buttons">
+
+            <button id="notificationButton">
+                🔔 <span id="notificationCount">3</span>
+            </button>
+
+            <!-- Dark mode button -->
+            <button id="darkModeButton">🌙</button>
+
+        </div>
+
+      </header>
+
+      <section class="cards">
+
+        <div class="card">
+            <h2>Checking</h2>
+            <p>$8,542.22</p>
+        </div>
+
+        <div class="card">
+            <h2>Savings</h2>
+            <p>$14,205.10</p>
+        </div>
+
+        <div class="card">
+            <h2>Credit Card</h2>
+            <p>-$420.38</p>
+        </div>
+
+      </section>
+
+      <!-- Monthly spending chart section -->
+      <section class="chart-section">
+
+          <h2>Monthly Spending</h2>
+
+          <canvas id="spendingChart"></canvas>
+
+      </section>
+    </main>
+
+</body>
+
+<!-- Load the Chart.js library, to create graphs and charts -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- Load our own JavaScript -->
+<script src="script.js"></script>
+
+<!-- Recent transactions table -->
+<section class="transactions">
+
+    <h2>Recent Transactions</h2>
+
+    <table>
+        <!-- table row1; headers-->
+        <tr>
+            <th>Date</th>
+            <th>Description</th>
+            <th>Amount</th>
+        </tr>
+
+        <!-- table row 2; table data-->
+        <tr>
+            <td>Jul 20</td>
+            <td>Amazon</td>
+            <td>-$82.45</td>
+        </tr>
+
+        <tr>
+            <td>Jul 18</td>
+            <td>Payroll</td>
+            <td>$2,150.00</td>
+        </tr>
+
+        <tr>
+            <td>Jul 17</td>
+            <td>Starbucks</td>
+            <td>-$6.75</td>
+        </tr>
+
+    </table>
+
+</section>
+
+</html>

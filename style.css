@@ -1,0 +1,163 @@
+
+body {
+    display: flex; /*Instead of stacking html Body's direct children vertically, line them up in a row.*/
+}
+
+aside {
+    width: 250px;
+    background-color: #1f3c88;
+    color: white;
+    padding: 20px;
+}
+
+aside ul {
+    list-style: none; /*Don't show bullets inside the side bar unordered list*/
+}
+
+aside li {
+    padding: 12px; /*Moves the content away from the edges inside the box.*/
+    margin-bottom: 10px; /*Moves the entire box away from other boxes.*/
+}
+
+main {
+    flex: 1;
+    padding: 30px;
+}
+.cards {
+    display: flex;
+    gap: 20px;
+}
+.card {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.card h2 {
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.card p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #1f3c88;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-buttons button {
+    padding: 10px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Style the monthly spending section */
+.chart-section {
+    background-color: white;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+/* Style the transactions section */
+.transactions {
+    background-color: white;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+/* Make the table use the full width of the card */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+/* Add spacing inside every table cell */
+th, td {
+    padding: 15px;
+}
+/* Style the table headings */
+th {
+    text-align: left;
+    border-bottom: 2px solid #ddd;
+}
+/* Add a divider below each transaction row */
+td {
+    border-bottom: 1px solid #eee;
+}
+/* Lift the card slightly when the mouse hovers over it */
+.card:hover {
+    transform: translateY(-5px); /*Negative numbers move up */
+    transition: transform 0.3s;
+}
+/* Highlight sidebar items when the mouse hovers over them */
+aside li:hover {
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Dark mode page background */
+.dark-mode {
+    background-color: #222;
+    color: white; /*text color white*/
+}
+
+/* Dark mode for cards and sections */
+.dark-mode .card,
+.dark-mode .chart-section,
+.dark-mode .transactions {
+    background-color: #333;
+    color: white;
+}
+/* Dark mode table borders */
+.dark-mode th,
+.dark-mode td {
+    border-bottom: 1px solid #555;
+}
+/* Adjust the layout for smaller screens, like phone */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    .cards {
+        flex-direction: column; /*Flexbox stack items vertically. Default is side-by-side*/
+    }
+}
+
+/* animate background and text color changes WHENEVER the color changes ( i.e. when togging the dark-mode button) */
+body {
+    display: flex;
+    transition: background-color 0.3s, color 0.3s;
+}
+/* animate card color changes */
+.card {
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Style the header buttons */
+.header-buttons button {
+    padding: 10px 14px;
+    margin-left: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: #24479d;
+    color: white;
+    cursor: pointer;
+}
+/* Darken the button when hovered */
+.header-buttons button:hover {
+    background-color: #16306d;
+}
