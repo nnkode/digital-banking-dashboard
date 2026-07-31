@@ -24,3 +24,5 @@ A responsive banking dashboard built with HTML, CSS, JavaScript, and Chart.js.
 - User authentication
 - Live transaction data
 - Transfer money functionality
+
+https://nnkode.github.io/digital-banking-dashboard/
